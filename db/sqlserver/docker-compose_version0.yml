@@ -1,0 +1,37 @@
+version: '3.8'  # Version of the Docker Compose file format.
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest  # The official SQL Server image from Microsoft.
+    container_name: my-sqlserver-db  # Custom name for the SQL Server container.
+    environment:
+      ACCEPT_EULA: "Y"  # Required to accept Microsoft's SQL Server EULA.
+      SA_PASSWORD: "YourStrong(!)Password"  # Strong password for the SQL Server 'sa' (system administrator) account.
+      # MSSQL_DB: "my_custom_db"  # Custom database name to be created inside the SQL Server.
+    ports:
+      - "1433:1433"  # Maps port 1433 on the host to port 1433 in the container, which is the default port for SQL Server.
+    volumes:
+      - sql_data:/var/opt/mssql  # Persists SQL Server data in a Docker volume, so data isn't lost when the container stops.
+      - ./scripts:/scripts  # Maps a folder on the host machine to `/scripts` in the container for running custom SQL scripts.
+    command:
+      - /bin/bash  # The command to run once the container starts.
+      - -c
+      - |
+        /opt/mssql/bin/sqlservr & wait $$!  # Start the SQL Server process and wait for it to finish before stopping.
+
+  cloudbeaver:
+    image: dbeaver/cloudbeaver:latest  # The official CloudBeaver image, which provides a web-based UI for SQL Server management.
+    container_name: cloudbeaver  # Custom name for the CloudBeaver container, so it’s easy to identify.
+    environment:
+      - CB_ADMIN_NAME=Admin1234  # Username for the CloudBeaver admin account.
+      - CB_ADMIN_PASSWORD=Admin-password1234  # Password for the CloudBeaver admin account.
+    ports:
+      - "8080:8978"  # Map port 8080 on the host to CloudBeaver's internal port 8978. This is where the CloudBeaver UI runs.
+    depends_on:
+      - sqlserver  # Ensures that the SQL Server container starts before the CloudBeaver container.
+    links:
+      - sqlserver  # Links the CloudBeaver container to the SQL Server container. CloudBeaver can access SQL Server using the name 'sqlserver'.
+
+volumes:
+  sql_data:  # Defines a named volume called 'sql_data' where the SQL Server data is stored. This persists data across container restarts.
+

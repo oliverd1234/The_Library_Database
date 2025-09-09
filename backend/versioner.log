@@ -1,0 +1,88 @@
+[2025-09-07T00:33:35.613Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Cargo.toml
+[2025-09-07T00:33:35.614Z] 🧩 Original file: Cargo.toml
+[2025-09-07T00:33:35.614Z] 🧩 Extension: .toml
+[2025-09-07T00:33:35.615Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-07T00:33:35.615Z] 🧼 Cleaned name after removing version suffix: Cargo
+[2025-09-07T00:33:35.615Z] ✅ Base name used for versioning: Cargo
+[2025-09-07T00:33:35.616Z] 📁 Created FileVersions directory: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions
+[2025-09-07T00:33:35.616Z] 📁 Created subfolder for Cargo: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Cargo
+[2025-09-07T00:33:35.617Z] 🔍 Looking for files matching: /^Cargo(?:[-_][\w]+)*[-_]v(\d+\.\d+).toml$/
+[2025-09-07T00:33:35.617Z] 🔢 Next version number: 0.1
+[2025-09-07T00:33:35.618Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Cargo\Cargo-v0.1.toml
+[2025-09-07T14:19:26.155Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Cargo.toml
+[2025-09-07T14:19:26.156Z] 🧩 Original file: Cargo.toml
+[2025-09-07T14:19:26.156Z] 🧩 Extension: .toml
+[2025-09-07T14:19:26.156Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-07T14:19:26.157Z] 🧼 Cleaned name after removing version suffix: Cargo
+[2025-09-07T14:19:26.157Z] ✅ Base name used for versioning: Cargo
+[2025-09-07T14:19:26.157Z] 🔍 Looking for files matching: /^Cargo(?:[-_][\w]+)*[-_]v(\d+\.\d+).toml$/
+[2025-09-07T14:19:26.158Z] 📎 Checking file: Cargo-v0.1.toml → match: Cargo-v0.1.toml
+[2025-09-07T14:19:26.158Z] 🔢 Next version number: 0.2
+[2025-09-07T14:19:26.159Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Cargo\Cargo-v0.2.toml
+[2025-09-07T20:21:00.186Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Cargo.toml
+[2025-09-07T20:21:00.187Z] 🧩 Original file: Cargo.toml
+[2025-09-07T20:21:00.187Z] 🧩 Extension: .toml
+[2025-09-07T20:21:00.187Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-07T20:21:00.188Z] 🧼 Cleaned name after removing version suffix: Cargo
+[2025-09-07T20:21:00.188Z] ✅ Base name used for versioning: Cargo
+[2025-09-07T20:21:00.188Z] 🔍 Looking for files matching: /^Cargo(?:[-_][\w]+)*[-_]v(\d+\.\d+).toml$/
+[2025-09-07T20:21:00.188Z] 📎 Checking file: Cargo-v0.1.toml → match: Cargo-v0.1.toml
+[2025-09-07T20:21:00.189Z] 📎 Checking file: Cargo-v0.2.toml → match: Cargo-v0.2.toml
+[2025-09-07T20:21:00.189Z] 🔢 Next version number: 0.3
+[2025-09-07T20:21:00.190Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Cargo\Cargo-v0.3.toml
+[2025-09-07T20:29:32.692Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Cargo.toml
+[2025-09-07T20:29:32.693Z] 🧩 Original file: Cargo.toml
+[2025-09-07T20:29:32.693Z] 🧩 Extension: .toml
+[2025-09-07T20:29:32.693Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-07T20:29:32.693Z] 🧼 Cleaned name after removing version suffix: Cargo
+[2025-09-07T20:29:32.693Z] ✅ Base name used for versioning: Cargo
+[2025-09-07T20:29:32.694Z] 🔍 Looking for files matching: /^Cargo(?:[-_][\w]+)*[-_]v(\d+\.\d+).toml$/
+[2025-09-07T20:29:32.694Z] 📎 Checking file: Cargo-v0.1.toml → match: Cargo-v0.1.toml
+[2025-09-07T20:29:32.694Z] 📎 Checking file: Cargo-v0.2.toml → match: Cargo-v0.2.toml
+[2025-09-07T20:29:32.694Z] 📎 Checking file: Cargo-v0.3.toml → match: Cargo-v0.3.toml
+[2025-09-07T20:29:32.694Z] 🔢 Next version number: 0.4
+[2025-09-07T20:29:32.696Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Cargo\Cargo-v0.4.toml
+[2025-09-08T14:16:13.647Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Cargo.toml
+[2025-09-08T14:16:13.649Z] 🧩 Original file: Cargo.toml
+[2025-09-08T14:16:13.649Z] 🧩 Extension: .toml
+[2025-09-08T14:16:13.649Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-08T14:16:13.650Z] 🧼 Cleaned name after removing version suffix: Cargo
+[2025-09-08T14:16:13.650Z] ✅ Base name used for versioning: Cargo
+[2025-09-08T14:16:13.650Z] 🔍 Looking for files matching: /^Cargo(?:[-_][\w]+)*[-_]v(\d+\.\d+).toml$/
+[2025-09-08T14:16:13.651Z] 📎 Checking file: Cargo-v0.1.toml → match: Cargo-v0.1.toml
+[2025-09-08T14:16:13.651Z] 📎 Checking file: Cargo-v0.2.toml → match: Cargo-v0.2.toml
+[2025-09-08T14:16:13.651Z] 📎 Checking file: Cargo-v0.3.toml → match: Cargo-v0.3.toml
+[2025-09-08T14:16:13.651Z] 📎 Checking file: Cargo-v0.4.toml → match: Cargo-v0.4.toml
+[2025-09-08T14:16:13.652Z] 🔢 Next version number: 0.5
+[2025-09-08T14:16:13.654Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Cargo\Cargo-v0.5.toml
+[2025-09-08T18:37:29.553Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Dockerfile
+[2025-09-08T18:37:29.555Z] 🧩 Original file: Dockerfile
+[2025-09-08T18:37:29.555Z] 🧩 Extension: 
+[2025-09-08T18:37:29.556Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-08T18:37:29.556Z] 🧼 Cleaned name after removing version suffix: Dockerfile
+[2025-09-08T18:37:29.556Z] ✅ Base name used for versioning: Dockerfile
+[2025-09-08T18:37:29.558Z] 📁 Created subfolder for Dockerfile: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Dockerfile
+[2025-09-08T18:37:29.558Z] 🔍 Looking for files matching: /^Dockerfile(?:[-_][\w]+)*[-_]v(\d+\.\d+)$/
+[2025-09-08T18:37:29.558Z] 🔢 Next version number: 0.1
+[2025-09-08T18:37:29.560Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Dockerfile\Dockerfile-v0.1
+[2025-09-08T18:43:51.660Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Dockerfile
+[2025-09-08T18:43:51.661Z] 🧩 Original file: Dockerfile
+[2025-09-08T18:43:51.661Z] 🧩 Extension: 
+[2025-09-08T18:43:51.661Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-08T18:43:51.662Z] 🧼 Cleaned name after removing version suffix: Dockerfile
+[2025-09-08T18:43:51.662Z] ✅ Base name used for versioning: Dockerfile
+[2025-09-08T18:43:51.663Z] 🔍 Looking for files matching: /^Dockerfile(?:[-_][\w]+)*[-_]v(\d+\.\d+)$/
+[2025-09-08T18:43:51.663Z] 📎 Checking file: Dockerfile-v0.1 → match: Dockerfile-v0.1
+[2025-09-08T18:43:51.663Z] 🔢 Next version number: 0.2
+[2025-09-08T18:43:51.664Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Dockerfile\Dockerfile-v0.2
+[2025-09-08T18:47:19.850Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\Dockerfile
+[2025-09-08T18:47:19.851Z] 🧩 Original file: Dockerfile
+[2025-09-08T18:47:19.851Z] 🧩 Extension: 
+[2025-09-08T18:47:19.851Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend
+[2025-09-08T18:47:19.852Z] 🧼 Cleaned name after removing version suffix: Dockerfile
+[2025-09-08T18:47:19.852Z] ✅ Base name used for versioning: Dockerfile
+[2025-09-08T18:47:19.853Z] 🔍 Looking for files matching: /^Dockerfile(?:[-_][\w]+)*[-_]v(\d+\.\d+)$/
+[2025-09-08T18:47:19.853Z] 📎 Checking file: Dockerfile-v0.1 → match: Dockerfile-v0.1
+[2025-09-08T18:47:19.853Z] 📎 Checking file: Dockerfile-v0.2 → match: Dockerfile-v0.2
+[2025-09-08T18:47:19.854Z] 🔢 Next version number: 0.3
+[2025-09-08T18:47:19.856Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\FileVersions\Dockerfile\Dockerfile-v0.3

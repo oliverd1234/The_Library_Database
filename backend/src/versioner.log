@@ -1,0 +1,299 @@
+[2025-09-07T00:05:18.089Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-07T00:05:18.090Z] 🧩 Original file: main.rs
+[2025-09-07T00:05:18.090Z] 🧩 Extension: .rs
+[2025-09-07T00:05:18.091Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T00:05:18.091Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-07T00:05:18.091Z] ✅ Base name used for versioning: main
+[2025-09-07T00:05:18.093Z] 📁 Created FileVersions directory: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions
+[2025-09-07T00:05:18.093Z] 📁 Created subfolder for main: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main
+[2025-09-07T00:05:18.094Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T00:05:18.095Z] 🔢 Next version number: 0.1
+[2025-09-07T00:05:18.096Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.1.rs
+[2025-09-07T00:16:52.933Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\sql_handler.rs
+[2025-09-07T00:16:52.934Z] 🧩 Original file: sql_handler.rs
+[2025-09-07T00:16:52.934Z] 🧩 Extension: .rs
+[2025-09-07T00:16:52.934Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T00:16:52.935Z] 🧼 Cleaned name after removing version suffix: sql_handler
+[2025-09-07T00:16:52.935Z] ✅ Base name used for versioning: sql_handler
+[2025-09-07T00:16:52.935Z] 📁 Created subfolder for sql_handler: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler
+[2025-09-07T00:16:52.936Z] 🔍 Looking for files matching: /^sql_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T00:16:52.936Z] 🔢 Next version number: 0.1
+[2025-09-07T00:16:52.937Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler\sql_handler-v0.1.rs
+[2025-09-07T00:17:31.170Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-07T00:17:31.171Z] 🧩 Original file: main.rs
+[2025-09-07T00:17:31.171Z] 🧩 Extension: .rs
+[2025-09-07T00:17:31.171Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T00:17:31.171Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-07T00:17:31.172Z] ✅ Base name used for versioning: main
+[2025-09-07T00:17:31.172Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T00:17:31.172Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-07T00:17:31.172Z] 🔢 Next version number: 0.2
+[2025-09-07T00:17:31.173Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.2.rs
+[2025-09-07T00:17:58.284Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\neo4j_handler.rs
+[2025-09-07T00:17:58.285Z] 🧩 Original file: neo4j_handler.rs
+[2025-09-07T00:17:58.285Z] 🧩 Extension: .rs
+[2025-09-07T00:17:58.285Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T00:17:58.286Z] 🧼 Cleaned name after removing version suffix: neo4j_handler
+[2025-09-07T00:17:58.286Z] ✅ Base name used for versioning: neo4j_handler
+[2025-09-07T00:17:58.286Z] 📁 Created subfolder for neo4j_handler: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler
+[2025-09-07T00:17:58.287Z] 🔍 Looking for files matching: /^neo4j_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T00:17:58.287Z] 🔢 Next version number: 0.1
+[2025-09-07T00:17:58.288Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler\neo4j_handler-v0.1.rs
+[2025-09-07T00:36:19.768Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\sql_handler.rs
+[2025-09-07T00:36:19.769Z] 🧩 Original file: sql_handler.rs
+[2025-09-07T00:36:19.769Z] 🧩 Extension: .rs
+[2025-09-07T00:36:19.769Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T00:36:19.770Z] 🧼 Cleaned name after removing version suffix: sql_handler
+[2025-09-07T00:36:19.770Z] ✅ Base name used for versioning: sql_handler
+[2025-09-07T00:36:19.770Z] 🔍 Looking for files matching: /^sql_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T00:36:19.771Z] 📎 Checking file: sql_handler-v0.1.rs → match: sql_handler-v0.1.rs
+[2025-09-07T00:36:19.771Z] 🔢 Next version number: 0.2
+[2025-09-07T00:36:19.772Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler\sql_handler-v0.2.rs
+[2025-09-07T00:36:21.349Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\neo4j_handler.rs
+[2025-09-07T00:36:21.350Z] 🧩 Original file: neo4j_handler.rs
+[2025-09-07T00:36:21.350Z] 🧩 Extension: .rs
+[2025-09-07T00:36:21.350Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T00:36:21.351Z] 🧼 Cleaned name after removing version suffix: neo4j_handler
+[2025-09-07T00:36:21.351Z] ✅ Base name used for versioning: neo4j_handler
+[2025-09-07T00:36:21.351Z] 🔍 Looking for files matching: /^neo4j_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T00:36:21.351Z] 📎 Checking file: neo4j_handler-v0.1.rs → match: neo4j_handler-v0.1.rs
+[2025-09-07T00:36:21.352Z] 🔢 Next version number: 0.2
+[2025-09-07T00:36:21.353Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler\neo4j_handler-v0.2.rs
+[2025-09-07T00:36:24.160Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-07T00:36:24.160Z] 🧩 Original file: main.rs
+[2025-09-07T00:36:24.161Z] 🧩 Extension: .rs
+[2025-09-07T00:36:24.161Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T00:36:24.161Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-07T00:36:24.161Z] ✅ Base name used for versioning: main
+[2025-09-07T00:36:24.162Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T00:36:24.162Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-07T00:36:24.162Z] 📎 Checking file: main-v0.2.rs → match: main-v0.2.rs
+[2025-09-07T00:36:24.162Z] 🔢 Next version number: 0.3
+[2025-09-07T00:36:24.163Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.3.rs
+[2025-09-07T14:18:12.344Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\neo4j_handler.rs
+[2025-09-07T14:18:12.345Z] 🧩 Original file: neo4j_handler.rs
+[2025-09-07T14:18:12.345Z] 🧩 Extension: .rs
+[2025-09-07T14:18:12.346Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T14:18:12.346Z] 🧼 Cleaned name after removing version suffix: neo4j_handler
+[2025-09-07T14:18:12.346Z] ✅ Base name used for versioning: neo4j_handler
+[2025-09-07T14:18:12.346Z] 🔍 Looking for files matching: /^neo4j_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T14:18:12.347Z] 📎 Checking file: neo4j_handler-v0.1.rs → match: neo4j_handler-v0.1.rs
+[2025-09-07T14:18:12.347Z] 📎 Checking file: neo4j_handler-v0.2.rs → match: neo4j_handler-v0.2.rs
+[2025-09-07T14:18:12.347Z] 🔢 Next version number: 0.3
+[2025-09-07T14:18:12.348Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler\neo4j_handler-v0.3.rs
+[2025-09-07T14:22:18.665Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\neo4j_handler.rs
+[2025-09-07T14:22:18.666Z] 🧩 Original file: neo4j_handler.rs
+[2025-09-07T14:22:18.666Z] 🧩 Extension: .rs
+[2025-09-07T14:22:18.666Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T14:22:18.667Z] 🧼 Cleaned name after removing version suffix: neo4j_handler
+[2025-09-07T14:22:18.667Z] ✅ Base name used for versioning: neo4j_handler
+[2025-09-07T14:22:18.667Z] 🔍 Looking for files matching: /^neo4j_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T14:22:18.667Z] 📎 Checking file: neo4j_handler-v0.1.rs → match: neo4j_handler-v0.1.rs
+[2025-09-07T14:22:18.668Z] 📎 Checking file: neo4j_handler-v0.2.rs → match: neo4j_handler-v0.2.rs
+[2025-09-07T14:22:18.668Z] 📎 Checking file: neo4j_handler-v0.3.rs → match: neo4j_handler-v0.3.rs
+[2025-09-07T14:22:18.668Z] 🔢 Next version number: 0.4
+[2025-09-07T14:22:18.669Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler\neo4j_handler-v0.4.rs
+[2025-09-07T14:25:39.079Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\sql_handler.rs
+[2025-09-07T14:25:39.080Z] 🧩 Original file: sql_handler.rs
+[2025-09-07T14:25:39.080Z] 🧩 Extension: .rs
+[2025-09-07T14:25:39.080Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T14:25:39.080Z] 🧼 Cleaned name after removing version suffix: sql_handler
+[2025-09-07T14:25:39.080Z] ✅ Base name used for versioning: sql_handler
+[2025-09-07T14:25:39.081Z] 🔍 Looking for files matching: /^sql_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T14:25:39.081Z] 📎 Checking file: sql_handler-v0.1.rs → match: sql_handler-v0.1.rs
+[2025-09-07T14:25:39.081Z] 📎 Checking file: sql_handler-v0.2.rs → match: sql_handler-v0.2.rs
+[2025-09-07T14:25:39.082Z] 🔢 Next version number: 0.3
+[2025-09-07T14:25:39.083Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler\sql_handler-v0.3.rs
+[2025-09-07T14:26:27.719Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\sql_handler.rs
+[2025-09-07T14:26:27.720Z] 🧩 Original file: sql_handler.rs
+[2025-09-07T14:26:27.720Z] 🧩 Extension: .rs
+[2025-09-07T14:26:27.721Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T14:26:27.721Z] 🧼 Cleaned name after removing version suffix: sql_handler
+[2025-09-07T14:26:27.721Z] ✅ Base name used for versioning: sql_handler
+[2025-09-07T14:26:27.721Z] 🔍 Looking for files matching: /^sql_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T14:26:27.722Z] 📎 Checking file: sql_handler-v0.1.rs → match: sql_handler-v0.1.rs
+[2025-09-07T14:26:27.722Z] 📎 Checking file: sql_handler-v0.2.rs → match: sql_handler-v0.2.rs
+[2025-09-07T14:26:27.722Z] 📎 Checking file: sql_handler-v0.3.rs → match: sql_handler-v0.3.rs
+[2025-09-07T14:26:27.722Z] 🔢 Next version number: 0.4
+[2025-09-07T14:26:27.723Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler\sql_handler-v0.4.rs
+[2025-09-07T19:59:27.232Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\sql_handler.rs
+[2025-09-07T19:59:27.233Z] 🧩 Original file: sql_handler.rs
+[2025-09-07T19:59:27.233Z] 🧩 Extension: .rs
+[2025-09-07T19:59:27.233Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T19:59:27.233Z] 🧼 Cleaned name after removing version suffix: sql_handler
+[2025-09-07T19:59:27.233Z] ✅ Base name used for versioning: sql_handler
+[2025-09-07T19:59:27.234Z] 🔍 Looking for files matching: /^sql_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T19:59:27.234Z] 📎 Checking file: sql_handler-v0.1.rs → match: sql_handler-v0.1.rs
+[2025-09-07T19:59:27.234Z] 📎 Checking file: sql_handler-v0.2.rs → match: sql_handler-v0.2.rs
+[2025-09-07T19:59:27.235Z] 📎 Checking file: sql_handler-v0.3.rs → match: sql_handler-v0.3.rs
+[2025-09-07T19:59:27.235Z] 📎 Checking file: sql_handler-v0.4.rs → match: sql_handler-v0.4.rs
+[2025-09-07T19:59:27.235Z] 🔢 Next version number: 0.5
+[2025-09-07T19:59:27.236Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler\sql_handler-v0.5.rs
+[2025-09-07T20:22:30.209Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\logging.rs
+[2025-09-07T20:22:30.210Z] 🧩 Original file: logging.rs
+[2025-09-07T20:22:30.210Z] 🧩 Extension: .rs
+[2025-09-07T20:22:30.210Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T20:22:30.211Z] 🧼 Cleaned name after removing version suffix: logging
+[2025-09-07T20:22:30.211Z] ✅ Base name used for versioning: logging
+[2025-09-07T20:22:30.212Z] 📁 Created subfolder for logging: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\logging
+[2025-09-07T20:22:30.212Z] 🔍 Looking for files matching: /^logging(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T20:22:30.212Z] 🔢 Next version number: 0.1
+[2025-09-07T20:22:30.213Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\logging\logging-v0.1.rs
+[2025-09-07T20:27:59.004Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\neo4j_handler.rs
+[2025-09-07T20:27:59.005Z] 🧩 Original file: neo4j_handler.rs
+[2025-09-07T20:27:59.005Z] 🧩 Extension: .rs
+[2025-09-07T20:27:59.005Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T20:27:59.006Z] 🧼 Cleaned name after removing version suffix: neo4j_handler
+[2025-09-07T20:27:59.006Z] ✅ Base name used for versioning: neo4j_handler
+[2025-09-07T20:27:59.006Z] 🔍 Looking for files matching: /^neo4j_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T20:27:59.007Z] 📎 Checking file: neo4j_handler-v0.1.rs → match: neo4j_handler-v0.1.rs
+[2025-09-07T20:27:59.007Z] 📎 Checking file: neo4j_handler-v0.2.rs → match: neo4j_handler-v0.2.rs
+[2025-09-07T20:27:59.007Z] 📎 Checking file: neo4j_handler-v0.3.rs → match: neo4j_handler-v0.3.rs
+[2025-09-07T20:27:59.007Z] 📎 Checking file: neo4j_handler-v0.4.rs → match: neo4j_handler-v0.4.rs
+[2025-09-07T20:27:59.007Z] 🔢 Next version number: 0.5
+[2025-09-07T20:27:59.008Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler\neo4j_handler-v0.5.rs
+[2025-09-07T20:30:57.687Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\neo4j_handler.rs
+[2025-09-07T20:30:57.688Z] 🧩 Original file: neo4j_handler.rs
+[2025-09-07T20:30:57.688Z] 🧩 Extension: .rs
+[2025-09-07T20:30:57.688Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-07T20:30:57.688Z] 🧼 Cleaned name after removing version suffix: neo4j_handler
+[2025-09-07T20:30:57.688Z] ✅ Base name used for versioning: neo4j_handler
+[2025-09-07T20:30:57.689Z] 🔍 Looking for files matching: /^neo4j_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-07T20:30:57.689Z] 📎 Checking file: neo4j_handler-v0.1.rs → match: neo4j_handler-v0.1.rs
+[2025-09-07T20:30:57.689Z] 📎 Checking file: neo4j_handler-v0.2.rs → match: neo4j_handler-v0.2.rs
+[2025-09-07T20:30:57.689Z] 📎 Checking file: neo4j_handler-v0.3.rs → match: neo4j_handler-v0.3.rs
+[2025-09-07T20:30:57.689Z] 📎 Checking file: neo4j_handler-v0.4.rs → match: neo4j_handler-v0.4.rs
+[2025-09-07T20:30:57.690Z] 📎 Checking file: neo4j_handler-v0.5.rs → match: neo4j_handler-v0.5.rs
+[2025-09-07T20:30:57.690Z] 🔢 Next version number: 0.6
+[2025-09-07T20:30:57.691Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler\neo4j_handler-v0.6.rs
+[2025-09-08T14:17:11.737Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-08T14:17:11.738Z] 🧩 Original file: main.rs
+[2025-09-08T14:17:11.738Z] 🧩 Extension: .rs
+[2025-09-08T14:17:11.738Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T14:17:11.739Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-08T14:17:11.739Z] ✅ Base name used for versioning: main
+[2025-09-08T14:17:11.739Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T14:17:11.740Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-08T14:17:11.740Z] 📎 Checking file: main-v0.2.rs → match: main-v0.2.rs
+[2025-09-08T14:17:11.740Z] 📎 Checking file: main-v0.3.rs → match: main-v0.3.rs
+[2025-09-08T14:17:11.740Z] 🔢 Next version number: 0.4
+[2025-09-08T14:17:11.742Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.4.rs
+[2025-09-08T14:17:28.018Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\neo4j_handler.rs
+[2025-09-08T14:17:28.019Z] 🧩 Original file: neo4j_handler.rs
+[2025-09-08T14:17:28.019Z] 🧩 Extension: .rs
+[2025-09-08T14:17:28.020Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T14:17:28.020Z] 🧼 Cleaned name after removing version suffix: neo4j_handler
+[2025-09-08T14:17:28.020Z] ✅ Base name used for versioning: neo4j_handler
+[2025-09-08T14:17:28.021Z] 🔍 Looking for files matching: /^neo4j_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T14:17:28.021Z] 📎 Checking file: neo4j_handler-v0.1.rs → match: neo4j_handler-v0.1.rs
+[2025-09-08T14:17:28.021Z] 📎 Checking file: neo4j_handler-v0.2.rs → match: neo4j_handler-v0.2.rs
+[2025-09-08T14:17:28.022Z] 📎 Checking file: neo4j_handler-v0.3.rs → match: neo4j_handler-v0.3.rs
+[2025-09-08T14:17:28.022Z] 📎 Checking file: neo4j_handler-v0.4.rs → match: neo4j_handler-v0.4.rs
+[2025-09-08T14:17:28.022Z] 📎 Checking file: neo4j_handler-v0.5.rs → match: neo4j_handler-v0.5.rs
+[2025-09-08T14:17:28.022Z] 📎 Checking file: neo4j_handler-v0.6.rs → match: neo4j_handler-v0.6.rs
+[2025-09-08T14:17:28.022Z] 🔢 Next version number: 0.7
+[2025-09-08T14:17:28.023Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\neo4j_handler\neo4j_handler-v0.7.rs
+[2025-09-08T14:17:40.705Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\sql_handler.rs
+[2025-09-08T14:17:40.706Z] 🧩 Original file: sql_handler.rs
+[2025-09-08T14:17:40.707Z] 🧩 Extension: .rs
+[2025-09-08T14:17:40.707Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T14:17:40.707Z] 🧼 Cleaned name after removing version suffix: sql_handler
+[2025-09-08T14:17:40.707Z] ✅ Base name used for versioning: sql_handler
+[2025-09-08T14:17:40.708Z] 🔍 Looking for files matching: /^sql_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T14:17:40.708Z] 📎 Checking file: sql_handler-v0.1.rs → match: sql_handler-v0.1.rs
+[2025-09-08T14:17:40.708Z] 📎 Checking file: sql_handler-v0.2.rs → match: sql_handler-v0.2.rs
+[2025-09-08T14:17:40.709Z] 📎 Checking file: sql_handler-v0.3.rs → match: sql_handler-v0.3.rs
+[2025-09-08T14:17:40.709Z] 📎 Checking file: sql_handler-v0.4.rs → match: sql_handler-v0.4.rs
+[2025-09-08T14:17:40.709Z] 📎 Checking file: sql_handler-v0.5.rs → match: sql_handler-v0.5.rs
+[2025-09-08T14:17:40.710Z] 🔢 Next version number: 0.6
+[2025-09-08T14:17:40.711Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler\sql_handler-v0.6.rs
+[2025-09-08T18:19:35.467Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-08T18:19:35.468Z] 🧩 Original file: main.rs
+[2025-09-08T18:19:35.469Z] 🧩 Extension: .rs
+[2025-09-08T18:19:35.469Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T18:19:35.469Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-08T18:19:35.469Z] ✅ Base name used for versioning: main
+[2025-09-08T18:19:35.470Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T18:19:35.470Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-08T18:19:35.470Z] 📎 Checking file: main-v0.2.rs → match: main-v0.2.rs
+[2025-09-08T18:19:35.471Z] 📎 Checking file: main-v0.3.rs → match: main-v0.3.rs
+[2025-09-08T18:19:35.471Z] 📎 Checking file: main-v0.4.rs → match: main-v0.4.rs
+[2025-09-08T18:19:35.471Z] 🔢 Next version number: 0.5
+[2025-09-08T18:19:35.473Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.5.rs
+[2025-09-08T20:33:15.158Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-08T20:33:15.159Z] 🧩 Original file: main.rs
+[2025-09-08T20:33:15.159Z] 🧩 Extension: .rs
+[2025-09-08T20:33:15.159Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T20:33:15.160Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-08T20:33:15.160Z] ✅ Base name used for versioning: main
+[2025-09-08T20:33:15.160Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T20:33:15.161Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-08T20:33:15.161Z] 📎 Checking file: main-v0.2.rs → match: main-v0.2.rs
+[2025-09-08T20:33:15.161Z] 📎 Checking file: main-v0.3.rs → match: main-v0.3.rs
+[2025-09-08T20:33:15.161Z] 📎 Checking file: main-v0.4.rs → match: main-v0.4.rs
+[2025-09-08T20:33:15.161Z] 📎 Checking file: main-v0.5.rs → match: main-v0.5.rs
+[2025-09-08T20:33:15.161Z] 🔢 Next version number: 0.6
+[2025-09-08T20:33:15.162Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.6.rs
+[2025-09-08T20:34:49.236Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-08T20:34:49.237Z] 🧩 Original file: main.rs
+[2025-09-08T20:34:49.237Z] 🧩 Extension: .rs
+[2025-09-08T20:34:49.237Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T20:34:49.238Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-08T20:34:49.238Z] ✅ Base name used for versioning: main
+[2025-09-08T20:34:49.238Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T20:34:49.238Z] 📎 Checking file: dockerVersion_main-v0.6.rs → match: none
+[2025-09-08T20:34:49.239Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-08T20:34:49.239Z] 📎 Checking file: main-v0.2.rs → match: main-v0.2.rs
+[2025-09-08T20:34:49.239Z] 📎 Checking file: main-v0.3.rs → match: main-v0.3.rs
+[2025-09-08T20:34:49.239Z] 📎 Checking file: main-v0.4.rs → match: main-v0.4.rs
+[2025-09-08T20:34:49.239Z] 📎 Checking file: main-v0.5.rs → match: main-v0.5.rs
+[2025-09-08T20:34:49.239Z] 🔢 Next version number: 0.6
+[2025-09-08T20:34:49.240Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.6.rs
+[2025-09-08T20:35:57.541Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-08T20:35:57.542Z] 🧩 Original file: main.rs
+[2025-09-08T20:35:57.542Z] 🧩 Extension: .rs
+[2025-09-08T20:35:57.542Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T20:35:57.542Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-08T20:35:57.542Z] ✅ Base name used for versioning: main
+[2025-09-08T20:35:57.543Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T20:35:57.543Z] 📎 Checking file: dockerVersion_main-v0.6.rs → match: none
+[2025-09-08T20:35:57.543Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-08T20:35:57.543Z] 📎 Checking file: main-v0.2.rs → match: main-v0.2.rs
+[2025-09-08T20:35:57.543Z] 📎 Checking file: main-v0.3.rs → match: main-v0.3.rs
+[2025-09-08T20:35:57.543Z] 📎 Checking file: main-v0.4.rs → match: main-v0.4.rs
+[2025-09-08T20:35:57.544Z] 📎 Checking file: main-v0.5.rs → match: main-v0.5.rs
+[2025-09-08T20:35:57.544Z] 📎 Checking file: main-v0.6.rs → match: main-v0.6.rs
+[2025-09-08T20:35:57.544Z] 🔢 Next version number: 0.7
+[2025-09-08T20:35:57.545Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.7.rs
+[2025-09-08T21:06:56.501Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\main.rs
+[2025-09-08T21:06:56.502Z] 🧩 Original file: main.rs
+[2025-09-08T21:06:56.502Z] 🧩 Extension: .rs
+[2025-09-08T21:06:56.502Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T21:06:56.503Z] 🧼 Cleaned name after removing version suffix: main
+[2025-09-08T21:06:56.503Z] ✅ Base name used for versioning: main
+[2025-09-08T21:06:56.503Z] 🔍 Looking for files matching: /^main(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T21:06:56.503Z] 📎 Checking file: dockerVersion_main-v0.6.rs → match: none
+[2025-09-08T21:06:56.504Z] 📎 Checking file: main-v0.1.rs → match: main-v0.1.rs
+[2025-09-08T21:06:56.504Z] 📎 Checking file: main-v0.2.rs → match: main-v0.2.rs
+[2025-09-08T21:06:56.504Z] 📎 Checking file: main-v0.3.rs → match: main-v0.3.rs
+[2025-09-08T21:06:56.504Z] 📎 Checking file: main-v0.4.rs → match: main-v0.4.rs
+[2025-09-08T21:06:56.504Z] 📎 Checking file: main-v0.5.rs → match: main-v0.5.rs
+[2025-09-08T21:06:56.504Z] 📎 Checking file: main-v0.6.rs → match: main-v0.6.rs
+[2025-09-08T21:06:56.504Z] 📎 Checking file: main-v0.7.rs → match: main-v0.7.rs
+[2025-09-08T21:06:56.504Z] 🔢 Next version number: 0.8
+[2025-09-08T21:06:56.505Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\main\main-v0.8.rs
+[2025-09-08T21:12:55.852Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\backend\src\sql_handler.rs
+[2025-09-08T21:12:55.853Z] 🧩 Original file: sql_handler.rs
+[2025-09-08T21:12:55.853Z] 🧩 Extension: .rs
+[2025-09-08T21:12:55.853Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\backend\src
+[2025-09-08T21:12:55.854Z] 🧼 Cleaned name after removing version suffix: sql_handler
+[2025-09-08T21:12:55.854Z] ✅ Base name used for versioning: sql_handler
+[2025-09-08T21:12:55.854Z] 🔍 Looking for files matching: /^sql_handler(?:[-_][\w]+)*[-_]v(\d+\.\d+).rs$/
+[2025-09-08T21:12:55.854Z] 📎 Checking file: sql_handler-v0.1.rs → match: sql_handler-v0.1.rs
+[2025-09-08T21:12:55.855Z] 📎 Checking file: sql_handler-v0.2.rs → match: sql_handler-v0.2.rs
+[2025-09-08T21:12:55.855Z] 📎 Checking file: sql_handler-v0.3.rs → match: sql_handler-v0.3.rs
+[2025-09-08T21:12:55.855Z] 📎 Checking file: sql_handler-v0.4.rs → match: sql_handler-v0.4.rs
+[2025-09-08T21:12:55.855Z] 📎 Checking file: sql_handler-v0.5.rs → match: sql_handler-v0.5.rs
+[2025-09-08T21:12:55.855Z] 📎 Checking file: sql_handler-v0.6.rs → match: sql_handler-v0.6.rs
+[2025-09-08T21:12:55.855Z] 🔢 Next version number: 0.7
+[2025-09-08T21:12:55.856Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\backend\src\FileVersions\sql_handler\sql_handler-v0.7.rs

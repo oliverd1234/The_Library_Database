@@ -1,0 +1,164 @@
+version: '3.8'  # Compose file format version
+
+################################################################################
+# NOTE:
+# This compose file is your original configuration with a new Metabase section
+# appended. I intentionally left your original services' settings unchanged,
+# except where a comment or depends_on was added to ensure Metabase starts
+# after the database it will commonly connect to (sqlserver).
+################################################################################
+
+services:
+
+  ################################################################
+  #                       Rust Backend Service                   #
+  ################################################################
+  backend:
+    build:
+      context: ../../backend  # Path to the backend folder (relative to where you run compose)
+      dockerfile: Dockerfile  # Dockerfile to build the backend image
+    container_name: rust-backend
+    ports:
+      - "8001:8001"  # Exposes the backend on host port 8001 -> container port 8001
+    environment:
+      # The backend uses internal Docker hostnames (service names) to connect
+      # to the databases. These are correct for inter-container communication.
+      DATABASE_URL: "sqlserver://sa:YourStrong(!)Password@sqlserver:1433/my_custom_db"
+      NEO4J_URL: "bolt://neo4j:YourStrongNeo4jPassword@neo4j:7687"
+    depends_on:
+      - sqlserver  # ensure sqlserver container is started before backend
+      - neo4j      # ensure neo4j container is started before backend
+
+
+  ################################################################
+  #                      SQL Server Service                      #
+  ################################################################
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest  # Official SQL Server image
+    container_name: my-sqlserver-db  # Friendly container name
+    environment:
+      ACCEPT_EULA: "Y"  # Required EULA acceptance for MS SQL
+      SA_PASSWORD: "YourStrong(!)Password"  # sa password (replace with secure value)
+      # MSSQL_DB: "my_custom_db"  # (optional) create DB on first start if supported
+    ports:
+      - "1433:1433"  # Host port 1433 -> container 1433 (default SQL Server port)
+    volumes:
+      - sql_data:/var/opt/mssql  # Persist SQL Server database files in named volume
+      - ./scripts:/scripts       # Mount host ./scripts into container for init scripts
+    command:
+      - /bin/bash
+      - -c
+      - |
+        /opt/mssql/bin/sqlservr & wait $$!  # Start SQL Server and keep the container running
+
+
+  ################################################################
+  #                        Neo4j Service                         #
+  ################################################################
+  neo4j:
+    image: neo4j:latest  # Official Neo4j image (community)
+    container_name: neo4j
+    environment:
+      # Format: <username>/<password>
+      NEO4J_AUTH: neo4j/YourStrongNeo4jPassword  # set a secure password for production
+    ports:
+      - "7474:7474"  # HTTP browser UI
+      - "7687:7687"  # Bolt protocol (drivers)
+    volumes:
+      - neo4j_data:/data  # Persist Neo4j database files
+    # No custom networks declared: this uses the default compose network
+    networks:
+      - default
+
+
+  ################################################################
+  #                    CloudBeaver Service                       #
+  ################################################################
+  cloudbeaver:
+    image: dbeaver/cloudbeaver:latest  # Official CloudBeaver image
+    container_name: cloudbeaver
+    environment:
+      - CB_ADMIN_NAME=Admin1234
+      - CB_ADMIN_PASSWORD=Admin-password1234
+    ports:
+      - "8080:8978"  # host:container (access UI at http://localhost:8080)
+    depends_on:
+      - sqlserver  # ensure SQL Server container starts first (note: does not wait for readiness)
+      - neo4j
+    links:
+      - sqlserver  # legacy linking; service name 'sqlserver' resolves on the default network
+      - neo4j
+    volumes:
+      - ./initial-data-sources.conf:/opt/cloudbeaver/conf/initial-data-sources.conf:ro
+      - ./drivers/neo4j:/opt/cloudbeaver/drivers/neo4j:ro
+
+
+  ################################################################
+  #                        Metabase Service                      #
+  #  (BI / explorer UI - dashboards, table browsing, visualizations)
+  ################################################################
+  metabase:
+    image: metabase/metabase:latest  # Official Metabase image
+    container_name: metabase
+    # Ports: host 3001 -> container 3000 to avoid colliding with other services
+    ports:
+      - "3001:3000"
+    # Store Metabase's application DB on a named volume. For production use,
+    # prefer a dedicated external DB (Postgres) rather than the default H2.
+    volumes:
+      - metabase_data:/metabase-data
+    environment:
+      # Using H2 file-based DB stored at /metabase-data/metabase.db inside the container.
+      # This is fine for evaluation, but in production you should use:
+      # MB_DB_TYPE=postgres MB_DB_DBNAME=... MB_DB_PORT=... MB_DB_USER=... MB_DB_PASS=...
+      - MB_DB_FILE=/metabase-data/metabase.db
+      # Optionally, you can set the Metabase setup token / basic admin via env vars.
+      # See Metabase docs if you want to preseed the admin user.
+    restart: unless-stopped
+    depends_on:
+      - sqlserver  # ensure SQL Server container starts before Metabase (doesn't guarantee readiness)
+#
+#latest password is: !Password1234
+#
+
+################################################################################
+# Named volumes used by the services above. These persist DB files between
+# container restarts. You can map them to host paths if you prefer bind mounts.
+################################################################################
+volumes:
+  sql_data:    # SQL Server database files persist here
+  neo4j_data:  # Neo4j database files persist here
+  metabase_data:  # Metabase H2 DB file persistence (use an external DB for production)
+
+
+################################################################################
+# NOTES / TIPS
+#
+# - Access endpoints:
+#     * CloudBeaver UI: http://localhost:8080
+#     * Metabase UI:    http://localhost:3001
+#     * Neo4j Browser:  http://localhost:7474
+#
+# - When connecting Metabase or CloudBeaver to SQL Server:
+#     * Use the Docker service name as the host (sqlserver), NOT 'localhost'.
+#       Example connection host: `sqlserver` port `1433`
+#     * JDBC URL (example for CloudBeaver or Metabase): jdbc:sqlserver://sqlserver:1433;databaseName=my_custom_db
+#
+# - Readiness vs startup:
+#     * docker-compose `depends_on` ensures startup order, but does NOT wait for the DB
+#       to be fully ready. If you see connection failures at first start, restart the
+#       dependent container after SQL Server logs "SQL Server is now ready for client connections."
+#
+# - Production considerations:
+#     * Replace any placeholder passwords with secure values.
+#     * Do NOT use H2 (the MB_DB_FILE approach) in production for Metabase; instead use Postgres.
+#     * Consider Docker secrets or environment management for sensitive values.
+#     * Limit exposed ports or place services behind a reverse proxy with TLS in production.
+#
+# - To start everything:
+#     docker-compose up -d
+#
+# - To view logs for a single service:
+#     docker-compose logs -f sqlserver
+#
+################################################################################

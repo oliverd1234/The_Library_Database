@@ -1,0 +1,87 @@
+version: '3.8'  # Version of the Docker Compose file format.
+
+services:
+
+
+################################################################
+  #                       Rust Backend Service                   #
+  ################################################################
+  backend:
+    build:
+      context: ../../backend  # Path to the backend folder.
+      dockerfile: Dockerfile  # Path to the backend Dockerfile.
+    container_name: rust-backend
+    ports:
+      - "8001:8001"  # Expose the backend on port 8000.
+    environment:
+      DATABASE_URL: "sqlserver://sa:YourStrong(!)Password@sqlserver:1433/my_custom_db"  # SQL Server connection string.
+      NEO4J_URL: "bolt://neo4j:YourStrongNeo4jPassword@neo4j:7687"  # Neo4j connection string.
+    depends_on:
+      - sqlserver
+      - neo4j
+
+
+  ################################################################
+  #                      SQL Server Service                      #
+  ################################################################
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest  # The official SQL Server image from Microsoft.
+    container_name: my-sqlserver-db  # Custom name for the SQL Server container.
+    environment:
+      ACCEPT_EULA: "Y"  # Required to accept Microsoft's SQL Server EULA.
+      SA_PASSWORD: "YourStrong(!)Password"  # Strong password for the SQL Server 'sa' (system administrator) account.
+      # MSSQL_DB: "my_custom_db"  # Custom database name to be created inside the SQL Server.
+    ports:
+      - "1433:1433"  # Maps port 1433 on the host to port 1433 in the container, which is the default port for SQL Server.
+    volumes:
+      - sql_data:/var/opt/mssql  # Persists SQL Server data in a Docker volume, so data isn't lost when the container stops.
+      - ./scripts:/scripts  # Maps a folder on the host machine to `/scripts` in the container for running custom SQL scripts.
+    command:
+      - /bin/bash  # The command to run once the container starts.
+      - -c
+      - |
+        /opt/mssql/bin/sqlservr & wait $$!  # Start the SQL Server process and wait for it to finish before stopping.
+
+
+  ################################################################
+  #                        Neo4j Service                         #
+  ################################################################
+  neo4j:
+    image: neo4j:latest  # The official Neo4j image.
+    container_name: neo4j  # Custom name for the Neo4j container.
+    environment:
+      NEO4J_AUTH: neo4j/YourStrongNeo4jPassword  # Sets the Neo4j authentication credentials. Replace with a secure password.
+    ports:
+      - "7474:7474"  # HTTP port for Neo4j Browser.
+      - "7687:7687"  # Bolt port for Neo4j connections.
+    volumes:
+      - neo4j_data:/data  # Persists Neo4j data in a Docker volume.
+    networks:
+      - default  # Connects Neo4j to the default network, allowing communication with other services.
+
+
+
+  ################################################################
+  #                    CloudBeaver Service                       #
+  ################################################################
+  cloudbeaver:
+    image: dbeaver/cloudbeaver:latest  # The official CloudBeaver image, which provides a web-based UI for SQL Server management.
+    container_name: cloudbeaver  # Custom name for the CloudBeaver container, so it’s easy to identify.
+    environment:
+      - CB_ADMIN_NAME=Admin1234  # Username for the CloudBeaver admin account.
+      - CB_ADMIN_PASSWORD=Admin-password1234  # Password for the CloudBeaver admin account.
+    ports:
+      - "8080:8978"  # Map port 8080 on the host to CloudBeaver's internal port 8978. This is where the CloudBeaver UI runs.
+    depends_on:
+      - sqlserver  # Ensures that the SQL Server container starts before the CloudBeaver container.
+      - neo4j        # Ensures that the Neo4j container starts before CloudBeaver.
+    links:
+      - sqlserver  # Links the CloudBeaver container to the SQL Server container. CloudBeaver can access SQL Server using the name 'sqlserver'.
+      - neo4j        # Links the CloudBeaver container to the Neo4j container. CloudBeaver can access Neo4j using the name 'neo4j'.
+    volumes:
+      - ./initial-data-sources.conf:/opt/cloudbeaver/conf/initial-data-sources.conf:ro  # Mounts initial data sources configuration.
+      - ./drivers/neo4j:/opt/cloudbeaver/drivers/neo4j:ro  # Mounts the Neo4j JDBC driver into CloudBeaver.
+
+volumes:
+  sql_data:  # Defines a named volume called 'sql_data' where the SQL Server data is stored.
+  neo4j_data:  # Defines a named volume called 'neo4j_data' where Neo4j data is stored.

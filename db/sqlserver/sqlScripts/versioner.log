@@ -1,0 +1,44 @@
+[2025-09-08T20:47:32.110Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\DDL.sql
+[2025-09-08T20:47:32.111Z] 🧩 Original file: DDL.sql
+[2025-09-08T20:47:32.111Z] 🧩 Extension: .sql
+[2025-09-08T20:47:32.111Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts
+[2025-09-08T20:47:32.112Z] 🧼 Cleaned name after removing version suffix: DDL
+[2025-09-08T20:47:32.112Z] ✅ Base name used for versioning: DDL
+[2025-09-08T20:47:32.112Z] 📁 Created FileVersions directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\FileVersions
+[2025-09-08T20:47:32.113Z] 📁 Created subfolder for DDL: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\FileVersions\DDL
+[2025-09-08T20:47:32.113Z] 🔍 Looking for files matching: /^DDL(?:[-_][\w]+)*[-_]v(\d+\.\d+).sql$/
+[2025-09-08T20:47:32.113Z] 🔢 Next version number: 0.1
+[2025-09-08T20:47:32.114Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\FileVersions\DDL\DDL-v0.1.sql
+[2025-09-08T20:48:16.191Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\DDL.sql
+[2025-09-08T20:48:16.191Z] 🧩 Original file: DDL.sql
+[2025-09-08T20:48:16.192Z] 🧩 Extension: .sql
+[2025-09-08T20:48:16.192Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts
+[2025-09-08T20:48:16.192Z] 🧼 Cleaned name after removing version suffix: DDL
+[2025-09-08T20:48:16.192Z] ✅ Base name used for versioning: DDL
+[2025-09-08T20:48:16.193Z] 🔍 Looking for files matching: /^DDL(?:[-_][\w]+)*[-_]v(\d+\.\d+).sql$/
+[2025-09-08T20:48:16.193Z] 📎 Checking file: DDL-v0.1.sql → match: DDL-v0.1.sql
+[2025-09-08T20:48:16.193Z] 🔢 Next version number: 0.2
+[2025-09-08T20:48:16.194Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\FileVersions\DDL\DDL-v0.2.sql
+[2025-09-08T21:18:48.047Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\DDL.sql
+[2025-09-08T21:18:48.048Z] 🧩 Original file: DDL.sql
+[2025-09-08T21:18:48.048Z] 🧩 Extension: .sql
+[2025-09-08T21:18:48.048Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts
+[2025-09-08T21:18:48.049Z] 🧼 Cleaned name after removing version suffix: DDL
+[2025-09-08T21:18:48.049Z] ✅ Base name used for versioning: DDL
+[2025-09-08T21:18:48.049Z] 🔍 Looking for files matching: /^DDL(?:[-_][\w]+)*[-_]v(\d+\.\d+).sql$/
+[2025-09-08T21:18:48.049Z] 📎 Checking file: DDL-v0.1.sql → match: DDL-v0.1.sql
+[2025-09-08T21:18:48.050Z] 📎 Checking file: DDL-v0.2.sql → match: DDL-v0.2.sql
+[2025-09-08T21:18:48.050Z] 🔢 Next version number: 0.3
+[2025-09-08T21:18:48.051Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\FileVersions\DDL\DDL-v0.3.sql
+[2025-09-08T21:18:48.105Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\DDL.sql
+[2025-09-08T21:18:48.106Z] 🧩 Original file: DDL.sql
+[2025-09-08T21:18:48.106Z] 🧩 Extension: .sql
+[2025-09-08T21:18:48.106Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts
+[2025-09-08T21:18:48.107Z] 🧼 Cleaned name after removing version suffix: DDL
+[2025-09-08T21:18:48.107Z] ✅ Base name used for versioning: DDL
+[2025-09-08T21:18:48.107Z] 🔍 Looking for files matching: /^DDL(?:[-_][\w]+)*[-_]v(\d+\.\d+).sql$/
+[2025-09-08T21:18:48.107Z] 📎 Checking file: DDL-v0.1.sql → match: DDL-v0.1.sql
+[2025-09-08T21:18:48.108Z] 📎 Checking file: DDL-v0.2.sql → match: DDL-v0.2.sql
+[2025-09-08T21:18:48.108Z] 📎 Checking file: DDL-v0.3.sql → match: DDL-v0.3.sql
+[2025-09-08T21:18:48.108Z] 🔢 Next version number: 0.4
+[2025-09-08T21:18:48.109Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\sqlScripts\FileVersions\DDL\DDL-v0.4.sql

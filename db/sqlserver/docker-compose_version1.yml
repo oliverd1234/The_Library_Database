@@ -1,0 +1,58 @@
+version: '3.8'
+
+services:
+  ################################################################
+  #                      SQL Server Service                      #
+  ################################################################
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: my-sqlserver-db
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "YourStrong(!)Password"
+    ports:
+      - "1433:1433"
+    volumes:
+      # Named volume for data
+      - sql_data:/var/opt/mssql
+    # No custom commands needed unless you want an entry script.
+
+  ################################################################
+  #                    CloudBeaver Service                       #
+  ################################################################
+  cloudbeaver:
+    image: dbeaver/cloudbeaver:latest
+    #xsentrypoint: ["/bin/sh", "-c", "sleep 600"]   # Just to keep it alive 10 minutes
+    container_name: cloudbeaver
+    environment:
+      # We can pass these if we want them read by the conf, but it's optional
+      - CLOUDBEAVER_WEB_SERVER_PORT=8978
+      - CB_SERVER_NAME=Test Server
+      - CB_SERVER_URL=https://cloudbeaver.domain.com:8978/
+      - CB_ADMIN_NAME=administrator
+      - CB_ADMIN_PASSWORD=S0mePazzworD
+      # CB_SERVER_CONFIGURATION=/opt/cloudbeaver/conf/cloudbeaver.conf
+
+      # Additional environment vars if needed. 
+      # But the local user is already defined in cloudbeaver.conf "security" block
+
+    volumes:
+      # Mount your custom conf file into the container's /opt/cloudb1eaver/conf
+      - ./initial-data-sources.conf:/opt/cloudbeaver/conf/initial-data-sources.conf:ro
+      #- ./cloudbeaver.conf:/opt/cloudbeaver/conf/cloudbeaver.conf:ro
+      # 2) Mount your initial-data.conf
+      #- ./cloudbeaver.conf:/opt/cloudbeaver/conf/cloudbeaver.conf:ro
+
+      
+
+    depends_on:
+      - sqlserver
+    links:
+      - sqlserver
+    ports:
+      - "8080:8978"
+    # If you need to explicitly force no wizard, this is mostly handled 
+    # by setting "anonymousAccessEnabled=false" in conf.
+
+volumes:
+  sql_data:

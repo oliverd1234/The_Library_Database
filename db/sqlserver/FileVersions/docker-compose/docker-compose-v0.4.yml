@@ -1,0 +1,256 @@
+version: '3.8'  # Compose file format version
+
+################################################################################
+# Combined docker-compose.yml
+#
+# - This file preserves your existing services exactly as provided:
+#     * backend (Rust)
+#     * sqlserver (Microsoft SQL Server)
+#     * neo4j (Neo4j)
+#     * cloudbeaver (DBeaver/CloudBeaver UI)
+#
+# - It **adds** a Postgres service to be used as Metabase's application database,
+#   plus the Metabase service itself configured to use that Postgres instance.
+#
+# - Extensive inline comments explain:
+#     * why Metabase needs its own DB (Postgres)
+#     * how Metabase uses Postgres (what it stores there)
+#     * helpful operational notes (backups, H2 migration notes, start order, healthchecks)
+#
+# IMPORTANT:
+# - I intentionally did NOT modify your existing service definitions other than
+#   adding depends_on where appropriate for ordering. The rest of those services
+#   remain unchanged.
+#
+# - Replace placeholder passwords below with secure values before running in
+#   any non-experimental environment.
+################################################################################
+
+services:
+
+  ################################################################
+  #                       Rust Backend Service                   #
+  ################################################################
+  backend:
+    build:
+      context: ../../backend  # path to your backend Dockerfile (relative)
+      dockerfile: Dockerfile
+    container_name: rust-backend
+    ports:
+      - "8001:8001"           # host:container -> backend API
+    environment:
+      # Use Docker service names for inter-container connectivity:
+      DATABASE_URL: "sqlserver://sa:YourStrong(!)Password@sqlserver:1433/my_custom_db"
+      NEO4J_URL: "bolt://neo4j:YourStrongNeo4jPassword@neo4j:7687"
+    depends_on:
+      - sqlserver
+      - neo4j
+
+
+  ################################################################
+  #                      SQL Server Service                      #
+  ################################################################
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: my-sqlserver-db
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "YourStrong(!)Password"  # change to secure value
+      # MSSQL_DB: "my_custom_db"  # optional: create DB on first run if you prefer
+    ports:
+      - "1433:1433"  # Exposes SQL Server to host on 1433 (useful for local tools)
+    volumes:
+      - sql_data:/var/opt/mssql  # persist SQL Server database files
+      - ./scripts:/scripts       # your init scripts (if any)
+    command:
+      - /bin/bash
+      - -c
+      - |
+        /opt/mssql/bin/sqlservr & wait $$!  # start SQL Server and keep container running
+
+
+  ################################################################
+  #                        Neo4j Service                         #
+  ################################################################
+  neo4j:
+    image: neo4j:latest
+    container_name: neo4j
+    environment:
+      # format username/password
+      NEO4J_AUTH: neo4j/YourStrongNeo4jPassword
+    ports:
+      - "7474:7474"  # Neo4j browser (HTTP)
+      - "7687:7687"  # Bolt protocol for drivers
+    volumes:
+      - neo4j_data:/data
+    networks:
+      - default
+
+
+  ################################################################
+  #                    CloudBeaver Service                       #
+  ################################################################
+  cloudbeaver:
+    image: dbeaver/cloudbeaver:latest
+    container_name: cloudbeaver
+    environment:
+      - CB_ADMIN_NAME=Admin1234
+      - CB_ADMIN_PASSWORD=Admin-password1234
+    ports:
+      - "8080:8978"  # access CloudBeaver at http://localhost:8080
+    depends_on:
+      - sqlserver
+      - neo4j
+    links:
+      - sqlserver
+      - neo4j
+    volumes:
+      - ./initial-data-sources.conf:/opt/cloudbeaver/conf/initial-data-sources.conf:ro
+      - ./drivers/neo4j:/opt/cloudbeaver/drivers/neo4j:ro
+
+
+  ################################################################
+  #                     Postgres (Metabase application DB)       #
+  ################################################################
+  # Purpose:
+  #  - This Postgres database is NOT a "data source" for your business data.
+  #  - Instead it's the *application database* used by Metabase itself to store:
+  #      * users and permissions
+  #      * saved questions & dashboards
+  #      * registered data sources metadata (connection info for SQL Server, Neo4j, etc.)
+  #      * query history, audit and job state
+  #      * cache metadata and various internal state used by Metabase
+  #
+  # Why Postgres?
+  #  - Metabase supports multiple application DBs; Postgres is the recommended
+  #    production-grade store. It is ACID, reliable, easy to backup, and supported.
+  #
+  # Notes:
+  #  - Metabase will automatically create its schema/tables inside this Postgres
+  #    database on first startup when pointed to it (no manual SQL needed).
+  #  - If you previously used H2 (the file-based default) and you care about
+  #    preserving dashboards/questions, you must back up the H2 file and perform
+  #    a migration (see the comments at the bottom of this file).
+  postgres:
+    image: postgres:15-alpine
+    container_name: metabase-postgres
+    restart: unless-stopped
+    environment:
+      # Credentials for Metabase to use to store its application data.
+      # Change these to secure values before production use.
+      POSTGRES_USER: metabase
+      POSTGRES_PASSWORD: metabasepass
+      POSTGRES_DB: metabase_db
+    volumes:
+      - metabase_pgdata:/var/lib/postgresql/data  # persist Postgres data
+    ports:
+      - "5432:5432"  # optional: expose Postgres to host (handy for admin tools)
+    healthcheck:   # helps detect when Postgres is ready to accept connections
+      test: ["CMD-SHELL", "pg_isready -U metabase -d metabase_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+
+  ################################################################
+  #                        Metabase Service                      #
+  ################################################################
+  # Metabase is the BI / analytics application. It will:
+  #  - use the Postgres service above as its *application database* (MB_* env vars)
+  #  - connect to your SQL Server (and other data sources) later via the Metabase UI
+  #    (Admin → Databases → Add database), where you'll supply 'sqlserver' as the host.
+  #
+  # Behavior on first start:
+  #  - Metabase checks MB_DB_* env vars and connects to Postgres.
+  #  - If the 'metabase_db' database is empty, Metabase runs migrations and creates
+  #    the necessary tables to store application metadata. This is automatic.
+  #
+  # Important operational note:
+  #  - Because Metabase stores dashboards, users, and connection configs in Postgres,
+  #    you must back up the Postgres volume regularly in production.
+  metabase:
+    image: metabase/metabase:latest
+    container_name: metabase
+    ports:
+      - "3001:3000"  # Metabase UI available at http://localhost:3001
+    environment:
+      # Tell Metabase to use Postgres for its application DB (replace creds as needed)
+      - MB_DB_TYPE=postgres
+      - MB_DB_HOST=postgres          # service name above
+      - MB_DB_PORT=5432
+      - MB_DB_DBNAME=metabase_db
+      - MB_DB_USER=metabase
+      - MB_DB_PASS=metabasepass
+      # Optional: you can set MB_JETTY_MAX_THREADS, MB_EMOJI_IN_LOGS, MB_SETUP_TOKEN, etc.
+    volumes:
+      - metabase_logs:/metabase-logs  # keep Metabase logs outside the container if desired
+    depends_on:
+      - postgres   # start Postgres before Metabase (compose won't wait for readiness)
+      - sqlserver  # we often connect Metabase to SQL Server; ensure it's starting too
+    restart: unless-stopped
+
+
+################################################################################
+# Named volumes to persist data between container restarts.
+################################################################################
+volumes:
+  sql_data:          # SQL Server persisted files
+  neo4j_data:        # Neo4j persisted files
+  metabase_pgdata:   # Postgres data for Metabase's application DB
+  metabase_logs:     # optional logs for Metabase
+
+
+################################################################################
+# Helpful operational notes (in-file documentation)
+#
+# 1) Starting the whole stack:
+#      docker-compose up -d
+#
+# 2) Order-of-start & readiness:
+#    - docker-compose 'depends_on' ensures containers start in the requested order,
+#      but it DOES NOT wait for the DB to be ready. Postgres and SQL Server may take
+#      a few seconds to fully initialize.
+#    - If Metabase fails to connect on first boot (rare), wait for Postgres to report
+#      readiness (docker-compose logs postgres) then restart Metabase:
+#         docker-compose restart metabase
+#
+# 3) Backing up Metabase application data (Postgres):
+#    - Dump Postgres to a file:
+#         docker exec -t metabase-postgres pg_dump -U metabase metabase_db > metabase_db_backup.sql
+#      (run from the host shell where docker can write the file)
+#
+#    - Restore example:
+#         cat metabase_db_backup.sql | docker exec -i metabase-postgres psql -U metabase -d metabase_db
+#
+# 4) If you were previously using H2 (the single-file default):
+#    - Locate and back up the H2 file (commonly at /metabase-data/metabase.db inside the container or
+#      inside the named volume 'metabase_data' if you were using that).
+#    - If you want to preserve dashboards/questions, you must migrate H2 -> Postgres.
+#      Migration overview (advanced):
+#        a) Stop Metabase.
+#        b) Use the H2 'Script' tool to export SQL from the H2 file.
+#        c) Transform SQL to be Postgres-compatible (data types, sequences, quoting).
+#        d) Import into Postgres and start Metabase pointed to Postgres.
+#      Note: This process can be fiddly. If you need, I can provide detailed step-by-step
+#      commands to export, transform, and import your H2 data into Postgres.
+#
+# 5) Adding your SQL Server as a Metabase data source:
+#    - Open Metabase at http://localhost:3001
+#    - Log in (first-boot creates an admin account interactively)
+#    - Admin -> Databases -> Add database
+#      Example connection values:
+#         Engine: Microsoft SQL Server
+#         Host: sqlserver            # Docker service name
+#         Port: 1433
+#         Database name: my_custom_db   (or 'master' to test)
+#         Username: sa
+#         Password: YourStrong(!)Password
+#
+# 6) Security and production hardening (brief):
+#    - Replace embedded passwords with secrets or environment-managed values.
+#    - Do not expose Metabase or Postgres ports to the public internet without a
+#      reverse proxy/HTTPS and proper authentication.
+#    - Use a managed Postgres or a dedicated Postgres container (as above) for
+#      production, and schedule regular backups.
+#
+################################################################################

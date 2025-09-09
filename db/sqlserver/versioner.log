@@ -1,0 +1,57 @@
+[2025-09-03T19:14:26.667Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\docker-compose.yml
+[2025-09-03T19:14:26.668Z] 🧩 Original file: docker-compose.yml
+[2025-09-03T19:14:26.668Z] 🧩 Extension: .yml
+[2025-09-03T19:14:26.669Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver
+[2025-09-03T19:14:26.669Z] 🧼 Cleaned name after removing version suffix: docker-compose
+[2025-09-03T19:14:26.669Z] ✅ Base name used for versioning: docker-compose
+[2025-09-03T19:14:26.670Z] 📁 Created FileVersions directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\FileVersions
+[2025-09-03T19:14:26.671Z] 📁 Created subfolder for docker-compose: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\FileVersions\docker-compose
+[2025-09-03T19:14:26.671Z] 🔍 Looking for files matching: /^docker-compose(?:[-_][\w]+)*[-_]v(\d+\.\d+).yml$/
+[2025-09-03T19:14:26.672Z] 🔢 Next version number: 0.1
+[2025-09-03T19:14:26.673Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\FileVersions\docker-compose\docker-compose-v0.1.yml
+[2025-09-03T19:14:34.973Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\docker-compose.yml
+[2025-09-03T19:14:34.974Z] 🧩 Original file: docker-compose.yml
+[2025-09-03T19:14:34.974Z] 🧩 Extension: .yml
+[2025-09-03T19:14:34.974Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver
+[2025-09-03T19:14:34.974Z] 🧼 Cleaned name after removing version suffix: docker-compose
+[2025-09-03T19:14:34.975Z] ✅ Base name used for versioning: docker-compose
+[2025-09-03T19:14:34.975Z] 🔍 Looking for files matching: /^docker-compose(?:[-_][\w]+)*[-_]v(\d+\.\d+).yml$/
+[2025-09-03T19:14:34.975Z] 📎 Checking file: docker-compose-v0.1.yml → match: docker-compose-v0.1.yml
+[2025-09-03T19:14:34.975Z] 🔢 Next version number: 0.2
+[2025-09-03T19:14:34.976Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\FileVersions\docker-compose\docker-compose-v0.2.yml
+[2025-09-03T19:31:57.204Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\docker-compose.yml
+[2025-09-03T19:31:57.205Z] 🧩 Original file: docker-compose.yml
+[2025-09-03T19:31:57.205Z] 🧩 Extension: .yml
+[2025-09-03T19:31:57.206Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver
+[2025-09-03T19:31:57.206Z] 🧼 Cleaned name after removing version suffix: docker-compose
+[2025-09-03T19:31:57.206Z] ✅ Base name used for versioning: docker-compose
+[2025-09-03T19:31:57.206Z] 🔍 Looking for files matching: /^docker-compose(?:[-_][\w]+)*[-_]v(\d+\.\d+).yml$/
+[2025-09-03T19:31:57.207Z] 📎 Checking file: docker-compose-v0.1.yml → match: docker-compose-v0.1.yml
+[2025-09-03T19:31:57.207Z] 📎 Checking file: docker-compose-v0.2.yml → match: docker-compose-v0.2.yml
+[2025-09-03T19:31:57.207Z] 🔢 Next version number: 0.3
+[2025-09-03T19:31:57.208Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\FileVersions\docker-compose\docker-compose-v0.3.yml
+[2025-09-03T19:45:04.073Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\docker-compose.yml
+[2025-09-03T19:45:04.074Z] 🧩 Original file: docker-compose.yml
+[2025-09-03T19:45:04.074Z] 🧩 Extension: .yml
+[2025-09-03T19:45:04.074Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver
+[2025-09-03T19:45:04.075Z] 🧼 Cleaned name after removing version suffix: docker-compose
+[2025-09-03T19:45:04.075Z] ✅ Base name used for versioning: docker-compose
+[2025-09-03T19:45:04.075Z] 🔍 Looking for files matching: /^docker-compose(?:[-_][\w]+)*[-_]v(\d+\.\d+).yml$/
+[2025-09-03T19:45:04.075Z] 📎 Checking file: docker-compose-v0.1.yml → match: docker-compose-v0.1.yml
+[2025-09-03T19:45:04.076Z] 📎 Checking file: docker-compose-v0.2.yml → match: docker-compose-v0.2.yml
+[2025-09-03T19:45:04.076Z] 📎 Checking file: docker-compose-v0.3.yml → match: docker-compose-v0.3.yml
+[2025-09-03T19:45:04.076Z] 🔢 Next version number: 0.4
+[2025-09-03T19:45:04.077Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\FileVersions\docker-compose\docker-compose-v0.4.yml
+[2025-09-08T20:25:28.551Z] 📂 File path received: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\docker-compose.yml
+[2025-09-08T20:25:28.558Z] 🧩 Original file: docker-compose.yml
+[2025-09-08T20:25:28.558Z] 🧩 Extension: .yml
+[2025-09-08T20:25:28.559Z] 🧩 Directory: c:\Users\olive_vtnsscq\The_Library\db\sqlserver
+[2025-09-08T20:25:28.559Z] 🧼 Cleaned name after removing version suffix: docker-compose
+[2025-09-08T20:25:28.559Z] ✅ Base name used for versioning: docker-compose
+[2025-09-08T20:25:28.560Z] 🔍 Looking for files matching: /^docker-compose(?:[-_][\w]+)*[-_]v(\d+\.\d+).yml$/
+[2025-09-08T20:25:28.560Z] 📎 Checking file: docker-compose-v0.1.yml → match: docker-compose-v0.1.yml
+[2025-09-08T20:25:28.561Z] 📎 Checking file: docker-compose-v0.2.yml → match: docker-compose-v0.2.yml
+[2025-09-08T20:25:28.561Z] 📎 Checking file: docker-compose-v0.3.yml → match: docker-compose-v0.3.yml
+[2025-09-08T20:25:28.561Z] 📎 Checking file: docker-compose-v0.4.yml → match: docker-compose-v0.4.yml
+[2025-09-08T20:25:28.561Z] 🔢 Next version number: 0.5
+[2025-09-08T20:25:28.562Z] ✅ New version saved: c:\Users\olive_vtnsscq\The_Library\db\sqlserver\FileVersions\docker-compose\docker-compose-v0.5.yml
